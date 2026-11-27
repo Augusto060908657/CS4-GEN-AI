@@ -1,0 +1,262 @@
+{
+ "n_com_resposta": 20,
+ "hit_at_1": 0.8,
+ "hit_at_3": 0.9,
+ "n_sem_resposta": 8,
+ "abstencao_correta": 0.875,
+ "score_minimo": 0.12,
+ "detalhes": [
+  {
+   "consulta": "o que fazer quando a temperatura da carcaça sobe",
+   "esperado": "POP-02_Superaquecimento.md",
+   "obtidos": [
+    "POP-02_Superaquecimento.md",
+    "Guia_Interpretacao_Sensores.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "como tratar vibração alta por desbalanceamento do rotor",
+   "esperado": "POP-01_Desbalanceamento.md",
+   "obtidos": [
+    "POP-01_Desbalanceamento.md",
+    "POP-01_Desbalanceamento.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "queda de rotação e aumento de corrente rolamento",
+   "esperado": "POP-03_Falha_Mecanica.md",
+   "obtidos": [
+    "POP-03_Falha_Mecanica.md",
+    "POP-03_Falha_Mecanica.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "pressão de óleo baixa vazamento na lubrificação",
+   "esperado": "POP-04_Vazamento_Pressao.md",
+   "obtidos": [
+    "POP-04_Vazamento_Pressao.md",
+    "POP-04_Vazamento_Pressao.md",
+    "POP-04_Vazamento_Pressao.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "quando escalonar para o engenheiro de manutenção",
+   "esperado": "Criterios_Severidade_e_Escalonamento.md",
+   "obtidos": [
+    "POP-01_Desbalanceamento.md",
+    "Criterios_Severidade_e_Escalonamento.md"
+   ],
+   "hit1": false,
+   "hit3": true
+  },
+  {
+   "consulta": "qual a periodicidade da manutenção preventiva",
+   "esperado": "Procedimento_Manutencao_Preventiva.md",
+   "obtidos": [
+    "Procedimento_Manutencao_Preventiva.md",
+    "Procedimento_Manutencao_Preventiva.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "o que é LOTO bloqueio e etiquetagem",
+   "esperado": "Glossario.md",
+   "obtidos": [
+    "Glossario.md",
+    "POP-03_Falha_Mecanica.md",
+    "POP-01_Desbalanceamento.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "o que significa z-score",
+   "esperado": "Glossario.md",
+   "obtidos": [
+    "Glossario.md",
+    "Guia_Interpretacao_Sensores.md",
+    "Guia_Interpretacao_Sensores.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "faixa nominal de temperatura da carcaça",
+   "esperado": "Guia_Interpretacao_Sensores.md",
+   "obtidos": [
+    "POP-02_Superaquecimento.md",
+    "POP-02_Superaquecimento.md",
+    "POP-04_Vazamento_Pressao.md"
+   ],
+   "hit1": false,
+   "hit3": false
+  },
+  {
+   "consulta": "o que é o baseline operacional de cada motor",
+   "esperado": "Guia_Interpretacao_Sensores.md",
+   "obtidos": [
+    "Guia_Interpretacao_Sensores.md",
+    "Glossario.md",
+    "Procedimento_Manutencao_Preventiva.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "como inspecionar acoplamento e chavetas com folga",
+   "esperado": "POP-01_Desbalanceamento.md",
+   "obtidos": [
+    "POP-01_Desbalanceamento.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "obstrução das aletas de refrigeração e ventilador",
+   "esperado": "POP-02_Superaquecimento.md",
+   "obtidos": [
+    "POP-02_Superaquecimento.md",
+    "Procedimento_Manutencao_Preventiva.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "verificar vedações mangueiras e filtro de óleo",
+   "esperado": "POP-04_Vazamento_Pressao.md",
+   "obtidos": [
+    "POP-04_Vazamento_Pressao.md",
+    "POP-04_Vazamento_Pressao.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "girar o eixo manualmente travamento ruído",
+   "esperado": "POP-03_Falha_Mecanica.md",
+   "obtidos": [
+    "POP-03_Falha_Mecanica.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "alerta persistente de 30 minutos é ruído de sensor",
+   "esperado": "Guia_Interpretacao_Sensores.md",
+   "obtidos": [
+    "Glossario.md",
+    "Guia_Interpretacao_Sensores.md"
+   ],
+   "hit1": false,
+   "hit3": true
+  },
+  {
+   "consulta": "quem decide desligar o motor",
+   "esperado": "Criterios_Severidade_e_Escalonamento.md",
+   "obtidos": [
+    "POP-02_Superaquecimento.md"
+   ],
+   "hit1": false,
+   "hit3": false
+  },
+  {
+   "consulta": "o que é NR-10",
+   "esperado": "Glossario.md",
+   "obtidos": [
+    "Glossario.md",
+    "POP-02_Superaquecimento.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "o que é o Isolation Forest",
+   "esperado": "Glossario.md",
+   "obtidos": [
+    "Glossario.md",
+    "Glossario.md",
+    "Guia_Interpretacao_Sensores.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "faixas de severidade baixo médio alto",
+   "esperado": "Criterios_Severidade_e_Escalonamento.md",
+   "obtidos": [
+    "Criterios_Severidade_e_Escalonamento.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "recalibração de sensores na revisão programada",
+   "esperado": "Procedimento_Manutencao_Preventiva.md",
+   "obtidos": [
+    "Procedimento_Manutencao_Preventiva.md"
+   ],
+   "hit1": true,
+   "hit3": true
+  },
+  {
+   "consulta": "qual o torque de aperto do parafuso do mancal modelo XJ-900",
+   "esperado": "(sem resposta)",
+   "obtidos": [],
+   "abstencao_correta": true
+  },
+  {
+   "consulta": "receita de bolo de chocolate",
+   "esperado": "(sem resposta)",
+   "obtidos": [],
+   "abstencao_correta": true
+  },
+  {
+   "consulta": "quem ganhou a copa do mundo",
+   "esperado": "(sem resposta)",
+   "obtidos": [],
+   "abstencao_correta": true
+  },
+  {
+   "consulta": "qual o preço do motor WEG W22",
+   "esperado": "(sem resposta)",
+   "obtidos": [],
+   "abstencao_correta": true
+  },
+  {
+   "consulta": "como configurar o wifi do roteador",
+   "esperado": "(sem resposta)",
+   "obtidos": [],
+   "abstencao_correta": true
+  },
+  {
+   "consulta": "qual a tensão nominal do enrolamento do motor 5",
+   "esperado": "(sem resposta)",
+   "obtidos": [],
+   "abstencao_correta": true
+  },
+  {
+   "consulta": "qual a capacidade do reservatório de óleo em litros",
+   "esperado": "(sem resposta)",
+   "obtidos": [
+    "POP-04_Vazamento_Pressao.md",
+    "POP-04_Vazamento_Pressao.md"
+   ],
+   "abstencao_correta": false
+  },
+  {
+   "consulta": "qual a previsão do tempo amanhã",
+   "esperado": "(sem resposta)",
+   "obtidos": [],
+   "abstencao_correta": true
+  }
+ ]
+}

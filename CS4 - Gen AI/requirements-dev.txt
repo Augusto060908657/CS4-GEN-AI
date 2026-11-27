@@ -1,0 +1,7 @@
+-r requirements.txt
+# Somente para regenerar figuras, telas e o PDF final
+matplotlib>=3.8
+seaborn>=0.13
+reportlab>=4.0
+playwright>=1.45
+graphviz>=0.20   # além do binário 'dot' do Graphviz instalado no sistema

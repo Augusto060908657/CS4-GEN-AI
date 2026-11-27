@@ -1,0 +1,6 @@
+digraph R { rankdir=TB; node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, fillcolor="#EEF3FA", color="#4C72B0"]; edge [fontname="Helvetica", fontsize=9];
+ subgraph cluster_i { label="Indexação (scripts/construir_indice.py)"; style=dashed; fontsize=10;
+  d [label="Documentos .md\n+ front matter"]; c [label="Divisão por seção (##)\nlimite 900 car., sobreposição 150"]; v [label="TF-IDF\n1-2 gramas, sem acentos,\nstopwords PT"]; i [label="indice_tfidf.joblib\n115 trechos + metadados", shape=folder]; d -> c -> v -> i; }
+ subgraph cluster_q { label="Consulta (tempo de execução)"; style=dashed; fontsize=10;
+  q [label="Consulta\n(pergunta ou falha + sensores)", fillcolor="#FFF4DD"]; g [label="Porta de relevância\ncosseno ≥ 0,12 na base inteira"]; f [label="Filtros de metadados\nfalha · ativo · tipo"]; k [label="Top-k trechos\n(k=3; k=4 se falha conhecida)"]; q -> g -> f -> k; }
+ i -> g [style=dotted]; r [label="Redator / Claude\nresposta ancorada\n+ fontes citadas", fillcolor="#E4F4E8"]; k -> r; g -> s [label="abaixo do limiar"]; s [label="“Não há informação\nsuficiente”", fillcolor="#FDE8E8"]; }

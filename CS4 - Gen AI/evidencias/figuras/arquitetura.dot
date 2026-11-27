@@ -1,0 +1,14 @@
+digraph G { rankdir=TB; nodesep=0.35; fontname="Helvetica"; node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, fillcolor="#EEF3FA", color="#4C72B0"];
+ edge [fontname="Helvetica", fontsize=9, color="#555555"];
+ U [label="Usuário\n(técnico / engenheiro)", fillcolor="#FFF4DD", color="#DD8452"];
+ UI [label="Interface\nStreamlit / CLI\n(filtros: ativo, período)"];
+ A [label="Assistente\n(orquestrador)\nmodo offline: regras + redator\nmodo LLM: Claude + tool use", fillcolor="#E4F4E8", color="#55A868"];
+ subgraph cluster_f { label="Ferramentas (forzy/ferramentas.py)"; style=dashed; color="#999999"; fontsize=10;
+   T1 [label="consultar_sensores\nhistorico_manutencao\nranking_motores"]; T2 [label="avaliar_anomalias\n(Isolation Forest)"]; T3 [label="diagnosticar_falha\n(Random Forest)"]; T4 [label="buscar_documentacao\n(RAG TF-IDF)"]; }
+ DB [label="SQLite\nmotor_anomalias.db\n(somente leitura)", shape=cylinder, fillcolor="#F3E8F7", color="#8172B3"];
+ M [label="Artefatos\n.joblib + baselines.json", shape=folder, fillcolor="#F3E8F7", color="#8172B3"];
+ IDX [label="Índice RAG\nindice_tfidf.joblib", shape=folder, fillcolor="#F3E8F7", color="#8172B3"];
+ D [label="docs_tecnicos/*.md\nPOPs, guias, glossário,\nfichas dos ativos", shape=note, fillcolor="#F3E8F7", color="#8172B3"];
+ U -> UI [label="pergunta"]; UI -> A; A -> T1; A -> T2; A -> T3; A -> T4;
+ T1 -> DB; T2 -> DB; T2 -> M; T3 -> M; T3 -> T2 [label="alertas", style=dashed]; T4 -> IDX; D -> IDX [label="indexação\n(offline)", style=dotted];
+ A -> UI [label="resposta + fontes\n+ avisos", constraint=false]; }

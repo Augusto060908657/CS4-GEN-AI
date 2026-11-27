@@ -1,0 +1,119 @@
+{
+ "fonte": "saídas do notebook executado no Google Colab",
+ "modelo_embeddings": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "limiares": {
+  "tfidf_projeto": 0.12,
+  "tfidf_recalibrado": 0.179,
+  "embeddings": 0.572
+ },
+ "principal": {
+  "n_com_resposta": 20,
+  "n_sem_resposta": 8,
+  "TF-IDF (projeto)": {
+   "hit1": 0.8,
+   "hit3": 0.9,
+   "abstencao": 0.875
+  },
+  "Embeddings": {
+   "hit1": 0.7,
+   "hit3": 0.95,
+   "abstencao": 0.875
+  },
+  "Híbrido (RRF)": {
+   "hit1": 0.75,
+   "hit3": 0.9,
+   "abstencao": 0.875
+  }
+ },
+ "extra": {
+  "n_parafrases": 6,
+  "n_fora_escopo": 4,
+  "TF-IDF (projeto)": {
+   "hit1": 0.3333333333333333,
+   "hit3": 0.3333333333333333,
+   "abstencao": 0.5,
+   "falsas_abstencoes": 0.3333333333333333
+  },
+  "Embeddings": {
+   "hit1": 0.3333333333333333,
+   "hit3": 0.5,
+   "abstencao": 1.0,
+   "falsas_abstencoes": 0.3333333333333333
+  },
+  "Híbrido (RRF)": {
+   "hit1": 0.16666666666666666,
+   "hit3": 0.16666666666666666,
+   "abstencao": 1.0,
+   "falsas_abstencoes": 0.3333333333333333
+  }
+ },
+ "capacidade_reservatorio": {
+  "tfidf_max": 0.241,
+  "embeddings_max": 0.493
+ },
+ "classificador_por_severidade": {
+  "[0,10)": {
+   "acuracia": 0.0938,
+   "n": 32
+  },
+  "[10,35)": {
+   "acuracia": 0.9086,
+   "n": 711
+  },
+  "[35,50)": {
+   "acuracia": 0.9972,
+   "n": 727
+  },
+  "[50,70)": {
+   "acuracia": 1.0,
+   "n": 1279
+  },
+  "[70,100]": {
+   "acuracia": 1.0,
+   "n": 5566
+  }
+ },
+ "motor1_por_dia": [
+  {
+   "dia": "2026-04-04",
+   "diag": "Falha mecânica",
+   "gabarito": "Falha mecânica"
+  },
+  {
+   "dia": "2026-04-05",
+   "diag": "Falha mecânica",
+   "gabarito": "Falha mecânica"
+  },
+  {
+   "dia": "2026-04-06",
+   "diag": "Superaquecimento",
+   "gabarito": "Superaquecimento"
+  },
+  {
+   "dia": "2026-04-07",
+   "diag": "Superaquecimento",
+   "gabarito": "Superaquecimento"
+  },
+  {
+   "dia": "2026-04-08",
+   "diag": null,
+   "gabarito": "Superaquecimento",
+   "n_alertas": 4
+  },
+  {
+   "dia": "2026-04-09",
+   "diag": "Superaquecimento",
+   "gabarito": "Superaquecimento"
+  },
+  {
+   "dia": "2026-04-10",
+   "diag": "Superaquecimento",
+   "gabarito": "Superaquecimento"
+  }
+ ],
+ "verificacoes": {
+  "confirmadas": 29,
+  "conclusao_mista": 1,
+  "erros_de_execucao": 0
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "n_treino": 24663,
+ "n_teste": 8547,
+ "classes": [
+  "Desbalanceamento",
+  "Falha mecânica",
+  "Superaquecimento",
+  "Vazamento de pressão"
+ ],
+ "comparacao_modelos": {
+  "Baseline (classe majoritária)": {
+   "acuracia": 0.17011817011817013,
+   "f1_macro": 0.07269273072692731
+  },
+  "Regressão logística": {
+   "acuracia": 0.997074997074997,
+   "f1_macro": 0.9965105503960335
+  },
+  "Random Forest": {
+   "acuracia": 0.9976599976599977,
+   "f1_macro": 0.9968593117303222
+  }
+ },
+ "relatorio_rf": {
+  "Desbalanceamento": {
+   "precision": 0.9864314789687924,
+   "recall": 1.0,
+   "f1-score": 0.9931693989071039,
+   "support": 1454.0
+  },
+  "Falha mecânica": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1-score": 1.0,
+   "support": 3629.0
+  },
+  "Superaquecimento": {
+   "precision": 1.0,
+   "recall": 0.9937467430953622,
+   "f1-score": 0.9968635650810246,
+   "support": 1919.0
+  },
+  "Vazamento de pressão": {
+   "precision": 1.0,
+   "recall": 0.9948220064724919,
+   "f1-score": 0.9974042829331603,
+   "support": 1545.0
+  },
+  "accuracy": 0.9976599976599977,
+  "macro avg": {
+   "precision": 0.9966078697421981,
+   "recall": 0.9971421873919635,
+   "f1-score": 0.9968593117303222,
+   "support": 8547.0
+  },
+  "weighted avg": {
+   "precision": 0.9976917480309612,
+   "recall": 0.9976599976599977,
+   "f1-score": 0.9976645728949514,
+   "support": 8547.0
+  }
+ },
+ "matriz_confusao_rf": [
+  [
+   1454,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   3629,
+   0,
+   0
+  ],
+  [
+   12,
+   0,
+   1907,
+   0
+  ],
+  [
+   8,
+   0,
+   0,
+   1537
+  ]
+ ],
+ "importancia_top8": {
+  "pressao_bar_z_roll1h": 0.1517,
+  "temperatura_c_z": 0.1343,
+  "rotacao_rpm_z_roll1h": 0.1259,
+  "pressao_bar_z": 0.1235,
+  "rotacao_rpm_z": 0.1153,
+  "temperatura_c_z_roll1h": 0.0912,
+  "vibracao_mm_s_z_roll1h": 0.0817,
+  "corrente_a_z_roll1h": 0.0652
+ },
+ "acuracia_leituras_em_alerta_teste": 0.9884546001202645,
+ "n_leituras_em_alerta_teste": 8315
+}

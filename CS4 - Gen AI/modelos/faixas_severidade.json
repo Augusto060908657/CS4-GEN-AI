@@ -1,0 +1,5 @@
+{
+ "limiar_alerta": 0.47591360069759076,
+ "limiar_alto": 0.5866243858210802,
+ "criterio": "limiar_alto = percentil 75 dos scores dos alertas do conjunto de treino"
+}

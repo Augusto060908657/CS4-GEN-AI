@@ -1,0 +1,402 @@
+{
+  "1": {
+    "media": {
+      "rotacao_rpm": 1743.5413541666667,
+      "vibracao_mm_s": 2.8854641203703704,
+      "temperatura_c": 73.46398148148148,
+      "corrente_a": 11.49280787037037,
+      "pressao_bar": 5.959796296296297
+    },
+    "desvio": {
+      "rotacao_rpm": 5.452317613778009,
+      "vibracao_mm_s": 0.23848453861787625,
+      "temperatura_c": 1.9928577527907316,
+      "corrente_a": 0.6942045257396432,
+      "pressao_bar": 0.14623965705250896
+    }
+  },
+  "2": {
+    "media": {
+      "rotacao_rpm": 1771.5992129629628,
+      "vibracao_mm_s": 1.5794340277777776,
+      "temperatura_c": 74.18386574074074,
+      "corrente_a": 12.388111111111114,
+      "pressao_bar": 4.7750717592592595
+    },
+    "desvio": {
+      "rotacao_rpm": 6.630521939401176,
+      "vibracao_mm_s": 0.23682630359350407,
+      "temperatura_c": 2.115484753108215,
+      "corrente_a": 0.6167392637186476,
+      "pressao_bar": 0.15931702241808515
+    }
+  },
+  "3": {
+    "media": {
+      "rotacao_rpm": 1755.5043518518519,
+      "vibracao_mm_s": 1.5046226851851852,
+      "temperatura_c": 64.01372685185186,
+      "corrente_a": 13.348733796296298,
+      "pressao_bar": 5.622712962962963
+    },
+    "desvio": {
+      "rotacao_rpm": 5.510965743899827,
+      "vibracao_mm_s": 0.2537715485127054,
+      "temperatura_c": 2.1008032381454944,
+      "corrente_a": 0.5532990078431538,
+      "pressao_bar": 0.14511800468586902
+    }
+  },
+  "4": {
+    "media": {
+      "rotacao_rpm": 1826.1995601851852,
+      "vibracao_mm_s": 1.8778541666666666,
+      "temperatura_c": 70.01390046296295,
+      "corrente_a": 13.798297453703704,
+      "pressao_bar": 5.571653935185185
+    },
+    "desvio": {
+      "rotacao_rpm": 5.316910686598894,
+      "vibracao_mm_s": 0.27596635446971424,
+      "temperatura_c": 2.4126445968327443,
+      "corrente_a": 0.7009940307546093,
+      "pressao_bar": 0.13357915624137698
+    }
+  },
+  "5": {
+    "media": {
+      "rotacao_rpm": 1807.3966898148149,
+      "vibracao_mm_s": 2.0994050925925927,
+      "temperatura_c": 67.28905092592592,
+      "corrente_a": 10.292578703703704,
+      "pressao_bar": 4.944679398148149
+    },
+    "desvio": {
+      "rotacao_rpm": 5.60101383274546,
+      "vibracao_mm_s": 0.2348536895023053,
+      "temperatura_c": 2.0070671604925625,
+      "corrente_a": 0.5914285839333802,
+      "pressao_bar": 0.13054997751031286
+    }
+  },
+  "6": {
+    "media": {
+      "rotacao_rpm": 1733.2148958333335,
+      "vibracao_mm_s": 2.533282407407407,
+      "temperatura_c": 63.24376157407408,
+      "corrente_a": 12.261168981481482,
+      "pressao_bar": 5.218753472222222
+    },
+    "desvio": {
+      "rotacao_rpm": 6.432737826182584,
+      "vibracao_mm_s": 0.2512347768531567,
+      "temperatura_c": 2.156351414074111,
+      "corrente_a": 0.47808643406017165,
+      "pressao_bar": 0.14221756310223096
+    }
+  },
+  "7": {
+    "media": {
+      "rotacao_rpm": 1794.046863425926,
+      "vibracao_mm_s": 3.050828703703704,
+      "temperatura_c": 61.17414351851853,
+      "corrente_a": 13.722599537037038,
+      "pressao_bar": 4.302358796296296
+    },
+    "desvio": {
+      "rotacao_rpm": 9.415844519537643,
+      "vibracao_mm_s": 0.25828088328992854,
+      "temperatura_c": 2.0844944543382,
+      "corrente_a": 0.5776342497604386,
+      "pressao_bar": 0.14958373320756196
+    }
+  },
+  "8": {
+    "media": {
+      "rotacao_rpm": 1718.2388078703705,
+      "vibracao_mm_s": 2.9328449074074077,
+      "temperatura_c": 72.11642361111112,
+      "corrente_a": 12.720766203703704,
+      "pressao_bar": 5.255650462962963
+    },
+    "desvio": {
+      "rotacao_rpm": 6.5834006369625735,
+      "vibracao_mm_s": 0.25690146625014876,
+      "temperatura_c": 1.9258072098381038,
+      "corrente_a": 0.5335315425815106,
+      "pressao_bar": 0.15331209710298346
+    }
+  },
+  "9": {
+    "media": {
+      "rotacao_rpm": 1768.303009259259,
+      "vibracao_mm_s": 2.6171851851851846,
+      "temperatura_c": 65.99335648148147,
+      "corrente_a": 13.758655092592592,
+      "pressao_bar": 5.726260416666666
+    },
+    "desvio": {
+      "rotacao_rpm": 6.018208698188261,
+      "vibracao_mm_s": 0.2538201547618051,
+      "temperatura_c": 1.9169437640859133,
+      "corrente_a": 0.5521264011958124,
+      "pressao_bar": 0.16769992365055328
+    }
+  },
+  "10": {
+    "media": {
+      "rotacao_rpm": 1770.6605324074073,
+      "vibracao_mm_s": 2.475921296296297,
+      "temperatura_c": 68.51733796296296,
+      "corrente_a": 10.370835648148148,
+      "pressao_bar": 5.784640046296296
+    },
+    "desvio": {
+      "rotacao_rpm": 5.323804611323618,
+      "vibracao_mm_s": 0.405629256291181,
+      "temperatura_c": 1.9774280142167748,
+      "corrente_a": 0.485231332710144,
+      "pressao_bar": 0.17132261718242142
+    }
+  },
+  "11": {
+    "media": {
+      "rotacao_rpm": 1756.149965277778,
+      "vibracao_mm_s": 2.5451574074074075,
+      "temperatura_c": 67.64939814814815,
+      "corrente_a": 10.244430555555553,
+      "pressao_bar": 5.197342592592594
+    },
+    "desvio": {
+      "rotacao_rpm": 7.018933414336798,
+      "vibracao_mm_s": 0.2248719011285331,
+      "temperatura_c": 1.9972288478811404,
+      "corrente_a": 0.5618711724442006,
+      "pressao_bar": 0.1425120566910449
+    }
+  },
+  "12": {
+    "media": {
+      "rotacao_rpm": 1728.397013888889,
+      "vibracao_mm_s": 2.96506712962963,
+      "temperatura_c": 69.70592592592592,
+      "corrente_a": 12.260350694444444,
+      "pressao_bar": 5.522953703703704
+    },
+    "desvio": {
+      "rotacao_rpm": 6.989649166503591,
+      "vibracao_mm_s": 0.23333849153461383,
+      "temperatura_c": 2.049444172075418,
+      "corrente_a": 0.5326562298618627,
+      "pressao_bar": 0.14935111834993414
+    }
+  },
+  "13": {
+    "media": {
+      "rotacao_rpm": 1670.607962962963,
+      "vibracao_mm_s": 3.2300787037037035,
+      "temperatura_c": 67.12245370370371,
+      "corrente_a": 11.322927083333331,
+      "pressao_bar": 5.798655092592593
+    },
+    "desvio": {
+      "rotacao_rpm": 90.69914023294987,
+      "vibracao_mm_s": 1.5940096266481707,
+      "temperatura_c": 1.8637768200550864,
+      "corrente_a": 1.1374393280299595,
+      "pressao_bar": 0.16995727324944299
+    }
+  },
+  "14": {
+    "media": {
+      "rotacao_rpm": 1765.898472222222,
+      "vibracao_mm_s": 1.9523749999999997,
+      "temperatura_c": 61.338055555555556,
+      "corrente_a": 12.669341435185185,
+      "pressao_bar": 4.151613425925926
+    },
+    "desvio": {
+      "rotacao_rpm": 6.024040505988326,
+      "vibracao_mm_s": 0.2397206090798899,
+      "temperatura_c": 2.005664117879902,
+      "corrente_a": 0.6721997874629394,
+      "pressao_bar": 0.15422041389072197
+    }
+  },
+  "15": {
+    "media": {
+      "rotacao_rpm": 1803.0743981481482,
+      "vibracao_mm_s": 1.892681712962963,
+      "temperatura_c": 65.94452546296296,
+      "corrente_a": 11.245074074074076,
+      "pressao_bar": 5.396496527777778
+    },
+    "desvio": {
+      "rotacao_rpm": 5.921585556842318,
+      "vibracao_mm_s": 0.23553188308140155,
+      "temperatura_c": 2.440367482939061,
+      "corrente_a": 0.5661052627508615,
+      "pressao_bar": 0.1461627731415112
+    }
+  },
+  "16": {
+    "media": {
+      "rotacao_rpm": 1794.9345833333334,
+      "vibracao_mm_s": 4.792065972222223,
+      "temperatura_c": 65.21474537037037,
+      "corrente_a": 10.108791666666665,
+      "pressao_bar": 5.787278935185186
+    },
+    "desvio": {
+      "rotacao_rpm": 8.459683604824447,
+      "vibracao_mm_s": 2.850655257180275,
+      "temperatura_c": 1.7041349820661176,
+      "corrente_a": 0.5580622117063391,
+      "pressao_bar": 0.1460261524928209
+    }
+  },
+  "17": {
+    "media": {
+      "rotacao_rpm": 1743.826898148148,
+      "vibracao_mm_s": 2.791212962962963,
+      "temperatura_c": 69.16995370370371,
+      "corrente_a": 11.273537037037036,
+      "pressao_bar": 4.581592592592592
+    },
+    "desvio": {
+      "rotacao_rpm": 5.396965084149841,
+      "vibracao_mm_s": 0.24604965454108074,
+      "temperatura_c": 2.1137831838198795,
+      "corrente_a": 0.6042682059734445,
+      "pressao_bar": 0.1622816741186379
+    }
+  },
+  "18": {
+    "media": {
+      "rotacao_rpm": 1716.9060416666664,
+      "vibracao_mm_s": 2.9185624999999997,
+      "temperatura_c": 71.90652777777778,
+      "corrente_a": 13.390912037037037,
+      "pressao_bar": 4.370355324074074
+    },
+    "desvio": {
+      "rotacao_rpm": 5.595818776150818,
+      "vibracao_mm_s": 0.2307807102508741,
+      "temperatura_c": 2.239704774041582,
+      "corrente_a": 0.5479518215510233,
+      "pressao_bar": 0.14759924269760444
+    }
+  },
+  "19": {
+    "media": {
+      "rotacao_rpm": 1714.9352430555552,
+      "vibracao_mm_s": 2.024295138888889,
+      "temperatura_c": 72.77962962962962,
+      "corrente_a": 13.35369212962963,
+      "pressao_bar": 4.46434837962963
+    },
+    "desvio": {
+      "rotacao_rpm": 4.965829747383418,
+      "vibracao_mm_s": 0.25285370631584675,
+      "temperatura_c": 2.16106988881981,
+      "corrente_a": 0.5467531882370932,
+      "pressao_bar": 0.14608835341781654
+    }
+  },
+  "20": {
+    "media": {
+      "rotacao_rpm": 1828.4305092592592,
+      "vibracao_mm_s": 2.1603564814814815,
+      "temperatura_c": 63.792997685185185,
+      "corrente_a": 11.722060185185185,
+      "pressao_bar": 4.4190810185185185
+    },
+    "desvio": {
+      "rotacao_rpm": 5.800385715625302,
+      "vibracao_mm_s": 0.24039457656214197,
+      "temperatura_c": 2.3597489656675577,
+      "corrente_a": 0.5575849605653739,
+      "pressao_bar": 0.1262319722659916
+    }
+  },
+  "21": {
+    "media": {
+      "rotacao_rpm": 1820.984525462963,
+      "vibracao_mm_s": 2.025429398148148,
+      "temperatura_c": 61.620648148148156,
+      "corrente_a": 10.583457175925925,
+      "pressao_bar": 4.736476851851852
+    },
+    "desvio": {
+      "rotacao_rpm": 7.155800233270103,
+      "vibracao_mm_s": 0.27609987851436335,
+      "temperatura_c": 2.003872132458761,
+      "corrente_a": 0.5501734739244555,
+      "pressao_bar": 0.16143861488836284
+    }
+  },
+  "22": {
+    "media": {
+      "rotacao_rpm": 1712.4911921296296,
+      "vibracao_mm_s": 2.7817268518518516,
+      "temperatura_c": 71.17950231481481,
+      "corrente_a": 10.394894675925926,
+      "pressao_bar": 4.10505324074074
+    },
+    "desvio": {
+      "rotacao_rpm": 7.177258250092619,
+      "vibracao_mm_s": 0.258523577838051,
+      "temperatura_c": 1.9882926591350931,
+      "corrente_a": 0.6026633453186064,
+      "pressao_bar": 0.1642198160116852
+    }
+  },
+  "23": {
+    "media": {
+      "rotacao_rpm": 1782.2817592592592,
+      "vibracao_mm_s": 1.9660069444444446,
+      "temperatura_c": 75.33807870370369,
+      "corrente_a": 10.560682870370371,
+      "pressao_bar": 5.308032407407406
+    },
+    "desvio": {
+      "rotacao_rpm": 5.433707519573236,
+      "vibracao_mm_s": 0.2660042084832139,
+      "temperatura_c": 1.7706237220316048,
+      "corrente_a": 0.6489666952820039,
+      "pressao_bar": 0.13769548050330296
+    }
+  },
+  "24": {
+    "media": {
+      "rotacao_rpm": 1771.1868981481482,
+      "vibracao_mm_s": 2.1490324074074074,
+      "temperatura_c": 65.84511574074074,
+      "corrente_a": 10.68575347222222,
+      "pressao_bar": 5.40105787037037
+    },
+    "desvio": {
+      "rotacao_rpm": 6.949810600754081,
+      "vibracao_mm_s": 0.2532164025317639,
+      "temperatura_c": 2.0442050651835193,
+      "corrente_a": 0.6322227738058589,
+      "pressao_bar": 0.15269607647500374
+    }
+  },
+  "25": {
+    "media": {
+      "rotacao_rpm": 1738.557511574074,
+      "vibracao_mm_s": 3.053560185185185,
+      "temperatura_c": 74.67715277777778,
+      "corrente_a": 12.068164351851852,
+      "pressao_bar": 5.13437962962963
+    },
+    "desvio": {
+      "rotacao_rpm": 6.978580761374128,
+      "vibracao_mm_s": 0.3540153510218595,
+      "temperatura_c": 2.315608391448017,
+      "corrente_a": 0.5243202855020069,
+      "pressao_bar": 0.15751199078386946
+    }
+  }
+}
